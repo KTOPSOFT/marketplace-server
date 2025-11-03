@@ -44,7 +44,7 @@
     "@well-known-components/pg-component": "^0.2.1",
     "@well-known-components/thegraph-component": "^1.6.0",
     "@well-known-components/tracer-component": "^1.2.0",
-    "@wert-io/widget-sc-signer": "^2.0.0",
+    "@wert-io/widget-sc-signer": "^2.0.2",
     "ajv": "^8.13.0",
     "ajv-formats": "^3.0.1",
     "canvas": "^2.11.2",
