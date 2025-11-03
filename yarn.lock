@@ -3085,7 +3085,7 @@
   dependencies:
     "@types/bn.js" "*"
 
-"@types/etag@^1.8.3":
+"@types/etag@^1.8.4":
   version "1.8.4"
   resolved "https://registry.yarnpkg.com/@types/etag/-/etag-1.8.4.tgz#0dc0307572e5ab346303c28c3aa2b13227893f44"
   integrity sha512-f1z/UMth8gQ6636NBqhFmJ3zES7EuDcUnV6K1gl1osHp+85KPKX+VixYWUpqLkw1fftCagyHJjJOZjZkEi2rHw==
