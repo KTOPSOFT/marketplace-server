@@ -4057,7 +4057,7 @@
     pg-query-stream "^4.2.3"
     sql-template-strings "^2.2.2"
 
-"@well-known-components/test-helpers@^1.5.0":
+"@well-known-components/test-helpers@^1.5.8":
   version "1.5.8"
   resolved "https://registry.yarnpkg.com/@well-known-components/test-helpers/-/test-helpers-1.5.8.tgz#c6826fab2c1244f91a0bef809d29fecbff787fdf"
   integrity sha512-NewY/t2l4D6iGMGlo9P6vsvzGwM1c3CBRPgyhydInNYgXSTqYIasI2h7lWWFwp0LxZeIX4LzNFIv3ZLQyy1wdw==

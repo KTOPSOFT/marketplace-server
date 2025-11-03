@@ -20,7 +20,7 @@
     "@dcl/eslint-config": "^1.1.12",
     "@types/node": "^20.2.5",
     "@types/seedrandom": "^3.0.8",
-    "@well-known-components/test-helpers": "^1.5.0",
+    "@well-known-components/test-helpers": "^1.5.8",
     "nodemon": "^2.0.22",
     "ts-jest": "^29.1.1",
     "ts-node": "^10.9.1",
