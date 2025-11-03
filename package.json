@@ -17,7 +17,7 @@
     "test:integration:watch": "jest --watch --verbose -c jest.integration.config.json --runInBand"
   },
   "devDependencies": {
-    "@dcl/eslint-config": "^1.1.12",
+    "@dcl/eslint-config": "^2.3.1",
     "@types/node": "^20.2.5",
     "@types/seedrandom": "^3.0.8",
     "@well-known-components/test-helpers": "^1.5.0",
